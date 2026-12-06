@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
-import { supabase } from '../supabase'
+import { supabase, supabaseConfigured } from '../supabase'
 import './Auth.css'
 
 export default function Auth() {
@@ -14,6 +14,21 @@ export default function Auth() {
       options: { redirectTo: window.location.origin },
     })
     if (error) setError(error.message)
+  }
+
+  if (!supabaseConfigured) {
+    return (
+      <main className="auth-page">
+        <div className="auth-card">
+          <h1 className="auth-title">Sign-in unavailable</h1>
+          <p className="auth-sub">
+            Sign-in isn't set up on this copy of Tajwiz, so progress and streaks
+            can't be saved. You can still take quizzes and read the Learn pages as a guest.
+          </p>
+          <Link to="/" className="google-btn">Continue as guest</Link>
+        </div>
+      </main>
+    )
   }
 
   return (
