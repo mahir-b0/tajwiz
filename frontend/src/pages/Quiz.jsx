@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../supabase'
 import { localDate } from '../lib/date.js'
+import { quizProgress } from '../lib/progress.js'
 import './Quiz.css'
 
 export default function Quiz({ quizData, setResults, user }) {
@@ -77,7 +78,7 @@ export default function Quiz({ quizData, setResults, user }) {
     }
   }
 
-  const progress = (current / quizData.length) * 100
+  const progress = quizProgress(current, quizData.length, revealed)
 
   return (
     <main className="quiz-page">
