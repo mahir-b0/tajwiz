@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../supabase'
+import { localDate } from '../lib/date.js'
 import './Quiz.css'
 
 export default function Quiz({ quizData, setResults, user }) {
@@ -37,7 +38,7 @@ export default function Quiz({ quizData, setResults, user }) {
 
   const updateStreak = async () => {
     if (!user) return
-    const today = new Date().toISOString().split('T')[0]
+    const today = localDate()
     const { data: profile } = await supabase
       .from('profiles')
       .select('streak_count, last_played_date')
@@ -47,7 +48,7 @@ export default function Quiz({ quizData, setResults, user }) {
     if (!profile) return
 
     const last = profile.last_played_date
-    const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0]
+    const yesterday = localDate(-1)
 
     let newStreak = profile.streak_count
     if (last === today) return 
