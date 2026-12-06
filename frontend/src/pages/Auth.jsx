@@ -1,16 +1,34 @@
+import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
-import { supabase } from '../supabase'
+import { supabase, supabaseConfigured } from '../supabase'
 import './Auth.css'
 
 export default function Auth() {
   const navigate = useNavigate()
+  const [error, setError] = useState(null)
 
   const handleGoogle = async () => {
+    setError(null)
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: { redirectTo: window.location.origin },
     })
-    if (error) alert(error.message)
+    if (error) setError(error.message)
+  }
+
+  if (!supabaseConfigured) {
+    return (
+      <main className="auth-page">
+        <div className="auth-card">
+          <h1 className="auth-title">Sign-in unavailable</h1>
+          <p className="auth-sub">
+            Sign-in isn't set up on this copy of Tajwiz, so progress and streaks
+            can't be saved. You can still take quizzes and read the Learn pages as a guest.
+          </p>
+          <Link to="/" className="google-btn">Continue as guest</Link>
+        </div>
+      </main>
+    )
   }
 
   return (
@@ -28,6 +46,12 @@ export default function Auth() {
           </svg>
           Continue with Google
         </button>
+
+        {error && (
+          <p className="auth-error" role="alert">
+            Sign-in failed: {error}
+          </p>
+        )}
 
         <Link to="/" className="auth-guest">Continue as guest →</Link>
       </div>

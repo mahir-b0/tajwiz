@@ -18,6 +18,7 @@ export default function App() {
   const [authReady, setAuthReady] = useState(false)
 
   useEffect(() => {
+    if (!supabase) { setAuthReady(true); return } // env missing: guest-only mode
     supabase.auth.getSession().then(({ data: { session } }) => {
       setUser(session?.user ?? null)
       setAuthReady(true)
