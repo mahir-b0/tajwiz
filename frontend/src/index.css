@@ -56,6 +56,25 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Added by applyTheme() for ~250ms while the theme flips: one shared colour
+   transition for every element, so nothing changes ahead of the rest. */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: background-color var(--transition), color var(--transition),
+    border-color var(--transition), fill var(--transition), stroke var(--transition) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-switching,
+  html.theme-switching *,
+  html.theme-switching *::before,
+  html.theme-switching *::after {
+    transition: none !important;
+  }
+}
+
 #root {
   min-height: 100vh;
   display: flex;
