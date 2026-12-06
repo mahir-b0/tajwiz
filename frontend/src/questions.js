@@ -1,4 +1,4 @@
-import { shuffle } from './lib/shuffle.js'
+import { buildQuiz } from './lib/quiz.js'
 
 const questions = {
   noon_sakinah: [
@@ -615,16 +615,7 @@ const questions = {
 }
 
 export function generateQuiz(topics, count) {
-  let pool = []
-  for (const topic of topics) {
-    if (questions[topic]) pool = [...pool, ...questions[topic]]
-  }
-  pool = shuffle(pool)
-  const selected = pool.slice(0, Math.min(count, pool.length))
-  return selected.map(q => ({
-    ...q,
-    options: shuffle(q.options),
-  }))
+  return buildQuiz(questions, topics, count)
 }
 
 export const TOPICS = [
