@@ -1,3 +1,5 @@
+import { shuffle } from './lib/shuffle.js'
+
 const questions = {
   noon_sakinah: [
     {
@@ -617,14 +619,11 @@ export function generateQuiz(topics, count) {
   for (const topic of topics) {
     if (questions[topic]) pool = [...pool, ...questions[topic]]
   }
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[pool[i], pool[j]] = [pool[j], pool[i]]
-  }
+  pool = shuffle(pool)
   const selected = pool.slice(0, Math.min(count, pool.length))
   return selected.map(q => ({
     ...q,
-    options: [...q.options].sort(() => Math.random() - 0.5),
+    options: shuffle(q.options),
   }))
 }
 
