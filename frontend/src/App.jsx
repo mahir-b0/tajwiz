@@ -8,17 +8,14 @@ import Results from './pages/Results'
 import Learn from './pages/Learn'
 import Auth from './pages/Auth'
 import Stats from './pages/Stats'
+import { currentTheme, applyTheme } from './lib/theme'
 
 export default function App() {
-  const [theme, setTheme] = useState('dark')
+  const [theme, setTheme] = useState(currentTheme)
   const [quizData, setQuizData] = useState(null)
   const [results, setResults] = useState(null)
   const [user, setUser] = useState(null)
   const [authReady, setAuthReady] = useState(false)
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme)
-  }, [])
 
   useEffect(() => {
     supabase.auth.getSession().then(({ data: { session } }) => {
@@ -33,11 +30,9 @@ export default function App() {
   }, [])
 
   const toggleTheme = () => {
-    setTheme(t => {
-      const next = t === 'dark' ? 'light' : 'dark'
-      document.documentElement.setAttribute('data-theme', next)
-      return next
-    })
+    const next = theme === 'dark' ? 'light' : 'dark'
+    applyTheme(next)
+    setTheme(next)
   }
 
   if (!authReady) return null
