@@ -1,9 +1,10 @@
 import { useNavigate } from 'react-router-dom'
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import './Results.css'
 
 export default function Results({ results }) {
   const navigate = useNavigate()
+  const reviewRef = useRef(null)
 
   useEffect(() => {
     if (!results) navigate('/')
@@ -37,7 +38,7 @@ export default function Results({ results }) {
 
       
 
-      <section className="review-section">
+      <section className="review-section" ref={reviewRef}>
         <h2 className="review-title">Review</h2>
         <div className="review-list">
           {answers.map((a, i) => (
@@ -62,7 +63,7 @@ export default function Results({ results }) {
         <button className="action-btn primary" onClick={() => navigate('/')}>
           New Quiz
         </button>
-        <button className="action-btn secondary" onClick={() => window.scrollTo(0,0)}>
+        <button className="action-btn secondary" onClick={() => reviewRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
           Review Answers ↑
         </button>
       </div>

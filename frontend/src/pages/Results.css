@@ -78,6 +78,8 @@
 
 /* Review */
 .review-section {
+  /* keep the heading clear of the sticky navbar when scrolled to */
+  scroll-margin-top: 88px;
   display: flex;
   flex-direction: column;
   gap: 16px;

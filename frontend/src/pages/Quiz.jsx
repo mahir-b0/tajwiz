@@ -2,7 +2,18 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../supabase'
 import { localDate } from '../lib/date.js'
+import { quizProgress } from '../lib/progress.js'
+import { createSaveQueue } from '../lib/saveQueue.js'
 import './Quiz.css'
+
+const SAVE_TIMEOUT_MS = 15000
+
+// One queue per tab, outside the component, so attempts that failed in an
+// earlier quiz are retried on the next save even after Quiz has unmounted.
+// The timeout stops a hung request from holding up later retries.
+const attemptQueue = createSaveQueue(rows =>
+  supabase.from('attempts').insert(rows).abortSignal(AbortSignal.timeout(SAVE_TIMEOUT_MS))
+)
 
 export default function Quiz({ quizData, setResults, user }) {
   const [current, setCurrent] = useState(0)
@@ -26,9 +37,9 @@ export default function Quiz({ quizData, setResults, user }) {
     setRevealed(true)
   }
 
-  const saveAttempt = async (question, correct) => {
+  const saveAttempt = (question, correct) => {
     if (!user) return
-    await supabase.from('attempts').insert({
+    attemptQueue.save({
       user_id: user.id,
       question_id: question.id,
       topic: question.topic,
@@ -39,12 +50,13 @@ export default function Quiz({ quizData, setResults, user }) {
   const updateStreak = async () => {
     if (!user) return
     const today = localDate()
-    const { data: profile } = await supabase
+    const { data: profile, error } = await supabase
       .from('profiles')
       .select('streak_count, last_played_date')
       .eq('id', user.id)
       .single()
 
+    if (error) throw error
     if (!profile) return
 
     const last = profile.last_played_date
@@ -55,18 +67,24 @@ export default function Quiz({ quizData, setResults, user }) {
     else if (last === yesterday) newStreak += 1
     else newStreak = 1 
 
-    await supabase.from('profiles').update({ streak_count: newStreak, last_played_date: today }).eq('id', user.id)
+    const { error: updateError } = await supabase
+      .from('profiles')
+      .update({ streak_count: newStreak, last_played_date: today })
+      .eq('id', user.id)
+    if (updateError) throw updateError
   }
 
-  const next = async () => {
+  // Nothing in here awaits the network: saves and the streak update run in
+  // the background so a slow or failing connection never stalls the quiz.
+  const next = () => {
     const correct = selected === q.answer
-    await saveAttempt(q, correct)
+    saveAttempt(q, correct)
 
     const newAnswers = [...answers, { question: q, chosen: selected, correct }]
     setAnswers(newAnswers)
 
     if (isLast) {
-      await updateStreak()
+      updateStreak().catch(err => console.error('Streak update failed:', err))
       const score = newAnswers.filter(a => a.correct).length
       setResults({ answers: newAnswers, score, total: quizData.length })
       navigate('/results')
@@ -77,7 +95,7 @@ export default function Quiz({ quizData, setResults, user }) {
     }
   }
 
-  const progress = (current / quizData.length) * 100
+  const progress = quizProgress(current, quizData.length, revealed)
 
   return (
     <main className="quiz-page">
