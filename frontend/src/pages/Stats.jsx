@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { supabase } from '../supabase'
+import { localDate } from '../lib/date.js'
 import './Stats.css'
 
 const TOPIC_LABELS = {
@@ -52,8 +53,8 @@ export default function Stats({ user }) {
 
   const isStreakAlive = () => {
     if (!profile?.last_played_date) return false
-    const today = new Date().toISOString().split('T')[0]
-    const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0]
+    const today = localDate()
+    const yesterday = localDate(-1)
     return profile.last_played_date === today || profile.last_played_date === yesterday
   }
 

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "wq1",
+    "topic": "waqf",
+    "word": "مـ",
+    "transliteration": "Meem (Waqf sign)",
+    "question": "What does the waqf sign مـ indicate?",
+    "options": [
+      "Compulsory stop",
+      "Compulsory join",
+      "Preferred stop",
+      "Permissible stop"
+    ],
+    "answer": "Compulsory stop",
+    "explanation": "مـ (Waqf Laazim) - you must stop here. Continuing would change the meaning"
+  },
+  {
+    "id": "wq2",
+    "topic": "waqf",
+    "word": "لا",
+    "transliteration": "Laa (Waqf sign)",
+    "question": "What does the waqf sign لا indicate?",
+    "options": [
+      "Do not stop",
+      "Must stop",
+      "Preferred stop",
+      "Either is fine"
+    ],
+    "answer": "Do not stop",
+    "explanation": "لا (Waqf Mamnoo) - do not stop here. Stopping would change or break the meaning"
+  },
+  {
+    "id": "wq3",
+    "topic": "waqf",
+    "word": "ج",
+    "transliteration": "Jeem (Waqf sign)",
+    "question": "What does the waqf sign ج indicate?",
+    "options": [
+      "Permissible stop",
+      "Compulsory stop",
+      "Do not stop",
+      "Continuing preferred"
+    ],
+    "answer": "Permissible stop",
+    "explanation": "ج (Waqf Jaa'iz) - stopping or continuing are both acceptable"
+  },
+  {
+    "id": "wq6",
+    "topic": "waqf",
+    "word": "قلي",
+    "transliteration": "Qaaf Laam Ya (Waqf sign)",
+    "question": "What does the waqf sign قلي indicate?",
+    "options": [
+      "Stopping is preferred",
+      "Continuing is preferred",
+      "Compulsory stop",
+      "Do not stop"
+    ],
+    "answer": "Stopping is preferred",
+    "explanation": "قلي (al-waqf al-awla) - stopping here is slightly preferred over continuing"
+  },
+  {
+    "id": "wq7",
+    "topic": "waqf",
+    "word": "صلي",
+    "transliteration": "Saad Laam Ya (Waqf sign)",
+    "question": "What does the waqf sign صلي indicate?",
+    "options": [
+      "Continuing is preferred",
+      "Stopping is preferred",
+      "Compulsory stop",
+      "Do not stop"
+    ],
+    "answer": "Continuing is preferred",
+    "explanation": "صلي (al-wasl al-awla) - continuing without stopping is preferred here"
+  },
+  {
+    "id": "wq8",
+    "topic": "waqf",
+    "word": "∴",
+    "transliteration": "Three dots (Mo'aanaqah)",
+    "question": "When you see three dots in two places in an ayah, what does it mean?",
+    "options": [
+      "Stop at one but not both",
+      "Stop at both",
+      "Continue past both",
+      "Stop at the first only"
+    ],
+    "answer": "Stop at one but not both",
+    "explanation": "Mo'aanaqah - the meaning connects both ways; stop at one set of dots but not both"
+  },
+  {
+    "id": "wq9",
+    "topic": "waqf",
+    "word": "سـ",
+    "transliteration": "Seen (sakt)",
+    "question": "What does the sakt sign س indicate?",
+    "options": [
+      "Pause briefly without breathing",
+      "Stop and breathe",
+      "Continue without stopping",
+      "Compulsory stop"
+    ],
+    "answer": "Pause briefly without breathing",
+    "explanation": "س (Sakt) - pause very briefly without taking a breath, then continue."
+  }
+]
