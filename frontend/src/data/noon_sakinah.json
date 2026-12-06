@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ns1",
+    "topic": "noon_sakinah",
+    "word": "مِنْ بَعْدِ",
+    "transliteration": "min ba'di",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Iqlaab",
+    "explanation": "Noon sakinah followed by ب applies Iqlaab - the noon is changed to a meem"
+  },
+  {
+    "id": "ns2",
+    "topic": "noon_sakinah",
+    "word": "مِنْ قَبْلُ",
+    "transliteration": "min qablu",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ق requires Ikhfaa"
+  },
+  {
+    "id": "ns3",
+    "topic": "noon_sakinah",
+    "word": "مَنْ آمَنَ",
+    "transliteration": "man aamana",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by a throat letter (ء) requires Ithaar"
+  },
+  {
+    "id": "ns4",
+    "topic": "noon_sakinah",
+    "word": "أَنْتُمْ",
+    "transliteration": "antum",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ت requires Ikhfaa"
+  },
+  {
+    "id": "ns5",
+    "topic": "noon_sakinah",
+    "word": "مِنْ عِلْمٍ",
+    "transliteration": "min 'ilmin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ع requires Ithaar"
+  },
+  {
+    "id": "ns6",
+    "topic": "noon_sakinah",
+    "word": "مِنْ يَعْمَلُ",
+    "transliteration": "min ya'malu",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by ي requires Idghaam with ghunnah"
+  },
+  {
+    "id": "ns7",
+    "topic": "noon_sakinah",
+    "word": "عَنْكَ",
+    "transliteration": "'anka",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ك requires Ikhfaa"
+  },
+  {
+    "id": "ns8",
+    "topic": "noon_sakinah",
+    "word": "مِنْ نِعْمَةٍ",
+    "transliteration": "min ni'matin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by ن requires Idghaam without ghunnah"
+  },
+  {
+    "id": "ns9",
+    "topic": "noon_sakinah",
+    "word": "مَنْ حَوْلَكَ",
+    "transliteration": "man hawlaka",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ح requires Ithaar"
+  },
+  {
+    "id": "ns10",
+    "topic": "noon_sakinah",
+    "word": "مِنْ وَلِيٍّ",
+    "transliteration": "min waliyyin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by و requires Idghaam with ghunnah"
+  },
+  {
+    "id": "ns11",
+    "topic": "noon_sakinah",
+    "word": "مِنْ دُونِ",
+    "transliteration": "min dooni",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by د requires Ikhfaa"
+  },
+  {
+    "id": "ns12",
+    "topic": "noon_sakinah",
+    "word": "مِنْ غِلٍّ",
+    "transliteration": "min ghillin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by غ requires Ithaar"
+  },
+  {
+    "id": "ns13",
+    "topic": "noon_sakinah",
+    "word": "مِنْ خَيْرٍ",
+    "transliteration": "min khayrin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by خ requires Ithaar"
+  },
+  {
+    "id": "ns14",
+    "topic": "noon_sakinah",
+    "word": "مَنْ هَادَ",
+    "transliteration": "man haada",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ه requires Ithaar"
+  },
+  {
+    "id": "ns15",
+    "topic": "noon_sakinah",
+    "word": "مِنْ مَاءٍ",
+    "transliteration": "min maa'in",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by م requires Idghaam with ghunnah"
+  },
+  {
+    "id": "ns16",
+    "topic": "noon_sakinah",
+    "word": "أَنْفُسَكُمْ",
+    "transliteration": "anfusakum",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ف requires Ikhfaa"
+  },
+  {
+    "id": "ns17",
+    "topic": "noon_sakinah",
+    "word": "مِنْ لَدُنْهُ",
+    "transliteration": "min ladunhu",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by ل requires Idghaam without ghunnah"
+  },
+  {
+    "id": "ns18",
+    "topic": "noon_sakinah",
+    "word": "مِنْ جَنَّةٍ",
+    "transliteration": "min jannatin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ج requires Ikhfaa"
+  },
+  {
+    "id": "ns19",
+    "topic": "noon_sakinah",
+    "word": "مِنْ زَكَاةٍ",
+    "transliteration": "min zakaatin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ز requires Ikhfaa"
+  },
+  {
+    "id": "ns20",
+    "topic": "noon_sakinah",
+    "word": "مِنْ غَيْرِ",
+    "transliteration": "min ghayri",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by غ requires Ithaar"
+  },
+  {
+    "id": "ns21",
+    "topic": "noon_sakinah",
+    "word": "إِنْ كُنْتُمْ",
+    "transliteration": "in kuntum",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ك requires Ikhfaa"
+  },
+  {
+    "id": "ns22",
+    "topic": "noon_sakinah",
+    "word": "مِنْ أَهْلِ",
+    "transliteration": "min ahli",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ء requires Ithaar"
+  },
+  {
+    "id": "ns23",
+    "topic": "noon_sakinah",
+    "word": "مِنْ شَيْءٍ",
+    "transliteration": "min shay'in",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ش requires Ikhfaa"
+  },
+  {
+    "id": "ns24",
+    "topic": "noon_sakinah",
+    "word": "مِنْ طِينٍ",
+    "transliteration": "min teenin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ط requires Ikhfaa"
+  },
+  {
+    "id": "ns25",
+    "topic": "noon_sakinah",
+    "word": "مِنْ رَبِّهِمْ",
+    "transliteration": "min rabbihim",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Idghaam",
+    "explanation": "Noon sakinah followed by ر requires Idghaam without ghunnah"
+  },
+  {
+    "id": "ns26",
+    "topic": "noon_sakinah",
+    "word": "مِنْ حَكِيمٍ",
+    "transliteration": "min hakeemin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ح requires Ithaar"
+  },
+  {
+    "id": "ns27",
+    "topic": "noon_sakinah",
+    "word": "أَنْبِئْهُمْ",
+    "transliteration": "ambi'hum",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Iqlaab",
+    "explanation": "Noon sakinah followed by ب applies Iqlaab"
+  },
+  {
+    "id": "ns28",
+    "topic": "noon_sakinah",
+    "word": "مِنْ صِيَامٍ",
+    "transliteration": "min siyaamin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ص requires Ikhfaa"
+  },
+  {
+    "id": "ns29",
+    "topic": "noon_sakinah",
+    "word": "مِنْ ثَمَرَةٍ",
+    "transliteration": "min thamaratin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ikhfaa",
+    "explanation": "Noon sakinah followed by ث requires Ikhfaa"
+  },
+  {
+    "id": "ns30",
+    "topic": "noon_sakinah",
+    "word": "مِنْ عَذَابٍ",
+    "transliteration": "min 'adhabin",
+    "question": "What rule applies to the noon sakinah?",
+    "options": [
+      "Ithaar",
+      "Idghaam",
+      "Iqlaab",
+      "Ikhfaa"
+    ],
+    "answer": "Ithaar",
+    "explanation": "Noon sakinah followed by ع requires Ithaar"
+  }
+]

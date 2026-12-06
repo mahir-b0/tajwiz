@@ -31,7 +31,7 @@ export default function Quiz({ quizData, setResults, user }) {
     await supabase.from('attempts').insert({
       user_id: user.id,
       question_id: question.id,
-      topic: question.id.split('_').slice(0, -1).join('_') || question.id.replace(/[0-9]/g, '').replace(/^(ns|ql|wq)/, m => ({ ns: 'noon_sakinah', ql: 'qalqalah', wq: 'waqf' }[m])),
+      topic: question.topic,
       correct,
     })
   }

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "noon_sakinah",
+    "label": "Noon Sakinah",
+    "arabic": "النون الساكنة",
+    "desc": "Ithaar, Idghaam, Iqlaab, Ikhfaa"
+  },
+  {
+    "id": "qalqalah",
+    "label": "Qalqalah",
+    "arabic": "القلقلة",
+    "desc": "Sughra, Wusta & Kubra"
+  },
+  {
+    "id": "waqf",
+    "label": "Waqf Signs",
+    "arabic": "علامات الوقف",
+    "desc": "Stop, continue & pause signs"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ql1",
+    "topic": "qalqalah",
+    "word": "يَجْعَلُ",
+    "transliteration": "yaj'alu",
+    "question": "What type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ج has a sukoon in the middle of the word - Qalqalah Sughra (light) (minor)"
+  },
+  {
+    "id": "ql2",
+    "topic": "qalqalah",
+    "word": "يَبْسُطُ",
+    "transliteration": "yabsutu",
+    "question": "What type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ب has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql3",
+    "topic": "qalqalah",
+    "word": "يَقْطَعُ",
+    "transliteration": "yaqta'u",
+    "question": "What type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ق has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql4",
+    "topic": "qalqalah",
+    "word": "أَحَدٌ",
+    "transliteration": "ahad (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the د?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, د gets a sukoon at the end of the word with no shaddah - Qalqalah Wusta (moderate) (middle)"
+  },
+  {
+    "id": "ql5",
+    "topic": "qalqalah",
+    "word": "الْفَلَقِ",
+    "transliteration": "al-falaq (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, ق gets a sukoon at end of word with no shaddah - Qalqalah Wusta (moderate)"
+  },
+  {
+    "id": "ql6",
+    "topic": "qalqalah",
+    "word": "الْحَقُّ",
+    "transliteration": "al-haqq (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ق has a shaddah at the end of the word - Qalqalah Kubra (heavy) (major), the strongest bounce"
+  },
+  {
+    "id": "ql7",
+    "topic": "qalqalah",
+    "word": "الْحَجُّ",
+    "transliteration": "al-hajj (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ج has a shaddah at the end of the word - Qalqalah Kubra (heavy)"
+  },
+  {
+    "id": "ql8",
+    "topic": "qalqalah",
+    "word": "يَدْخُلُونَ",
+    "transliteration": "yadkhuloona",
+    "question": "What type of Qalqalah is on the د?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "د is a qalqalah letter with a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql9",
+    "topic": "qalqalah",
+    "word": "قَدْ أَفْلَحَ",
+    "transliteration": "qad aflaha",
+    "question": "What type of Qalqalah is on the د?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "د has a sukoon in the middle of the phrase - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql10",
+    "topic": "qalqalah",
+    "word": "الْحَبَّ",
+    "transliteration": "al-habb (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ب has a shaddah at the end of the word - Qalqalah Kubra (heavy)"
+  },
+  {
+    "id": "ql11",
+    "topic": "qalqalah",
+    "word": "يَقْبَلُ",
+    "transliteration": "yaqbalu",
+    "question": "What type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ق has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql12",
+    "topic": "qalqalah",
+    "word": "يَطْبَعُ",
+    "transliteration": "yatba'u",
+    "question": "What type of Qalqalah is on the ط?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ط has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql13",
+    "topic": "qalqalah",
+    "word": "الْبَقَرِ",
+    "transliteration": "al-baqar (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "No Qalqalah",
+    "explanation": "ق here has a fatha (حركة), not a sukoon, so there is no Qalqalah on it when continuing. When stopping, the word ends on ر which is not a qalqalah letter"
+  },
+  {
+    "id": "ql14",
+    "topic": "qalqalah",
+    "word": "الْحَقِّ",
+    "transliteration": "al-haqqi (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ق has a shaddah at the end - Qalqalah Kubra (heavy)"
+  },
+  {
+    "id": "ql15",
+    "topic": "qalqalah",
+    "word": "الْفَجْرِ",
+    "transliteration": "al-fajr (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "When stopping the word ends on ر, which is not a qalqalah letter. However, ج has a sukoon mid-word when continuing, giving Sughra"
+  },
+  {
+    "id": "ql16",
+    "topic": "qalqalah",
+    "word": "أَبْتَرُ",
+    "transliteration": "abtar (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "When stopping the word ends on ر, not a qalqalah letter. ب has a sukoon mid-word when continuing giving Sughra"
+  },
+  {
+    "id": "ql17",
+    "topic": "qalqalah",
+    "word": "وَالطَّارِقِ",
+    "transliteration": "wat-taariq (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, ق is at the end of the word with no shaddah - Qalqalah Wusta (moderate)"
+  },
+  {
+    "id": "ql18",
+    "topic": "qalqalah",
+    "word": "الْمَشْرِقِ",
+    "transliteration": "al-mashriq (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, ق is at the end with no shaddah - Qalqalah Wusta (moderate)"
+  },
+  {
+    "id": "ql19",
+    "topic": "qalqalah",
+    "word": "الْحَبِّ",
+    "transliteration": "al-habb (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ب has a shaddah at the end - Qalqalah Kubra (heavy)"
+  },
+  {
+    "id": "ql20",
+    "topic": "qalqalah",
+    "word": "يَجْتَبِي",
+    "transliteration": "yajtabee",
+    "question": "What type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ج has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql21",
+    "topic": "qalqalah",
+    "word": "أَجْدَرُ",
+    "transliteration": "ajdaru",
+    "question": "What type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ج has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql22",
+    "topic": "qalqalah",
+    "word": "الْإِنجِيلَ",
+    "transliteration": "al-injeel",
+    "question": "What type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "No Qalqalah",
+    "explanation": "ج here has a kasrah (حركة), not a sukoon, so there is no Qalqalah"
+  },
+  {
+    "id": "ql23",
+    "topic": "qalqalah",
+    "word": "وَالْفَجْرِ",
+    "transliteration": "wal-fajr",
+    "question": "What type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ج has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql24",
+    "topic": "qalqalah",
+    "word": "الْقَدْرِ",
+    "transliteration": "al-qadr (when stopping)",
+    "question": "When stopping, is there Qalqalah on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "No Qalqalah",
+    "explanation": "ق has a fatha here, not a sukoon. The word ends on ر when stopping, which is not a qalqalah letter"
+  },
+  {
+    "id": "ql25",
+    "topic": "qalqalah",
+    "word": "الْبُرُوجِ",
+    "transliteration": "al-burooj (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, ج is at the end of the word with no shaddah - Qalqalah Wusta (moderate)"
+  },
+  {
+    "id": "ql26",
+    "topic": "qalqalah",
+    "word": "الْحَجِّ",
+    "transliteration": "al-hajj (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ج?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ج has a shaddah at the end - Qalqalah Kubra (heavy)"
+  },
+  {
+    "id": "ql27",
+    "topic": "qalqalah",
+    "word": "يَبْتَغِ",
+    "transliteration": "yabtaghi",
+    "question": "What type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Sughra (light)",
+    "explanation": "ب has a sukoon in the middle of the word - Qalqalah Sughra (light)"
+  },
+  {
+    "id": "ql28",
+    "topic": "qalqalah",
+    "word": "تَبَّتْ",
+    "transliteration": "tabbat (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ب?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "No Qalqalah",
+    "explanation": "When stopping the word ends on ت, which is not a qalqalah letter. ب has a fatha on it, so no qalqalah is applied there."
+  },
+  {
+    "id": "ql29",
+    "topic": "qalqalah",
+    "word": "الْغَسَقِ",
+    "transliteration": "al-ghasaq (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Wusta (moderate)",
+    "explanation": "When stopping, ق is at the end of the word with no shaddah - Qalqalah Wusta (moderate)"
+  },
+  {
+    "id": "ql30",
+    "topic": "qalqalah",
+    "word": "الْحَقَّ",
+    "transliteration": "al-haqqa (when stopping)",
+    "question": "When stopping on this word, what type of Qalqalah is on the ق?",
+    "options": [
+      "Qalqalah Sughra (light)",
+      "Qalqalah Wusta (moderate)",
+      "Qalqalah Kubra (heavy)",
+      "No Qalqalah"
+    ],
+    "answer": "Qalqalah Kubra (heavy)",
+    "explanation": "When stopping, ق has a shaddah at the end - Qalqalah Kubra (heavy)"
+  }
+]
