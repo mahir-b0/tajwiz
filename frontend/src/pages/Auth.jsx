@@ -1,16 +1,19 @@
+import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { supabase } from '../supabase'
 import './Auth.css'
 
 export default function Auth() {
   const navigate = useNavigate()
+  const [error, setError] = useState(null)
 
   const handleGoogle = async () => {
+    setError(null)
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: { redirectTo: window.location.origin },
     })
-    if (error) alert(error.message)
+    if (error) setError(error.message)
   }
 
   return (
@@ -28,6 +31,12 @@ export default function Auth() {
           </svg>
           Continue with Google
         </button>
+
+        {error && (
+          <p className="auth-error" role="alert">
+            Sign-in failed: {error}
+          </p>
+        )}
 
         <Link to="/" className="auth-guest">Continue as guest →</Link>
       </div>
