@@ -1,0 +1,70 @@
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+.error-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-lg);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+
+.error-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.error-sub {
+  font-size: 0.92rem;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.error-btn {
+  padding: 11px 22px;
+  background: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.error-btn:hover {
+  border-color: var(--gold);
+}
+
+.error-link {
+  font-size: 0.88rem;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.error-link:hover {
+  text-decoration: underline;
+}
